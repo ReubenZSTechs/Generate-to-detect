@@ -39,7 +39,7 @@ from pytorch_pretrained_biggan import BigGAN
 
 
 ap = argparse.ArgumentParser(description="Download pretrained models into ./models")
-ap.add_argument("--models-dir", default="./models", type=Path)
+ap.add_argument("--models-dir", default="./models/pretrained", type=Path)
 ap.add_argument("--with-biggan", action="store_true", help="also download BigGAN-deep-256")
 args = ap.parse_args()
 

@@ -174,7 +174,7 @@ def get_genimage(data_dir: Path, url: str | None, skip_download: bool, delete_ar
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Download Imagenette and GenImage SD V1.4 into ./data")
-    ap.add_argument("--data-dir", default="./data", type=Path)
+    ap.add_argument("--data-dir", default="./data/raw", type=Path)
     ap.add_argument("--only", choices=["imagenette", "genimage"], help="download just one dataset")
     ap.add_argument("--genimage-url", help="Google Drive URL of the GenImage 'Stable Diffusion V1.4' folder")
     ap.add_argument("--skip-genimage-download", action="store_true",
